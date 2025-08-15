@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bäckebol Pizzeria - Göteborg</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🍕 Bäckebol Pizzeria</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hem" class="nav-link active">Hem</a></li>
+                    <li><a href="#meny" class="nav-link">Meny</a></li>
+                    <li><a href="#om-oss" class="nav-link">Om oss</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hem" class="hero">
+        <div class="hero-content">
+            <h2>Välkommen till Bäckebol Pizzeria</h2>
+            <p>Autentisk pizza och orientaliska rätter i hjärtat av Göteborg</p>
+            <a href="#meny" class="cta-button">Se vår meny</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="meny" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Vår Meny</h2>
+            
+            <!-- Kategori Navigation -->
+            <div class="category-nav">
+                <a href="#pizzas" class="category-nav-link">🍕 Pizzor</a>
+                <a href="#varmratter" class="category-nav-link">🍗 Varmrätter</a>
+                <a href="#familjekombos" class="category-nav-link">👨‍👩‍👧‍👦 Familj</a>
+                <a href="#rullar" class="category-nav-link">🥙 Rullar</a>
+                <a href="#sallader" class="category-nav-link">🥗 Sallader</a>
+                <a href="#saser" class="category-nav-link">🥫 Såser</a>
+                <a href="#tillbehor" class="category-nav-link">🍽️ Förrätter</a>
+                <a href="#drycker" class="category-nav-link">🥤 Drycker</a>
+            </div>
+            
+            <!-- Pizzor -->
+            <div id="pizzas" class="menu-category">
+                <h3 class="category-title">🍕 Pizzor</h3>
+                <div class="menu-grid" id="pizzas-grid">
+                    <!-- Pizzas will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Varmrätter -->
+            <div id="varmratter" class="menu-category">
+                <h3 class="category-title">🍗 Varmrätter / Grillrätter</h3>
+                <div class="menu-grid" id="varmratter-grid">
+                    <!-- Varmrätter will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Familjekombos -->
+            <div id="familjekombos" class="menu-category">
+                <h3 class="category-title">👨‍👩‍👧‍👦 Familjekombos</h3>
+                <div class="menu-grid" id="familjekombos-grid">
+                    <!-- Familjekombos will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Rullar -->
+            <div id="rullar" class="menu-category">
+                <h3 class="category-title">🥙 Rullar</h3>
+                <div class="menu-grid" id="rullar-grid">
+                    <!-- Rullar will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Sallader -->
+            <div id="sallader" class="menu-category">
+                <h3 class="category-title">🥗 Sallader</h3>
+                <div class="menu-grid" id="sallader-grid">
+                    <!-- Sallader will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Såser -->
+            <div id="saser" class="menu-category">
+                <h3 class="category-title">🥫 Såser</h3>
+                <div class="menu-grid" id="saser-grid">
+                    <!-- Såser will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Tillbehör -->
+            <div id="tillbehor" class="menu-category">
+                <h3 class="category-title">🍽️ Förrätter</h3>
+                <div class="menu-grid" id="tillbehor-grid">
+                    <!-- Tillbehör will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Drycker -->
+            <div id="drycker" class="menu-category">
+                <h3 class="category-title">🥤 Drycker</h3>
+                <div class="menu-grid" id="drycker-grid">
+                    <!-- Drycker will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Om oss Section -->
+    <section id="om-oss" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Om Bäckebol Pizzeria</h2>
+            <div class="about-content">
+                <p>Vi erbjuder autentisk pizza och orientaliska rätter tillagade med färska ingredienser och traditionella recept. Vårt mål är att ge dig en smakupplevelse som tar dig på en kulinarisk resa.</p>
+                <p>Välkommen att besöka oss på Transportgatan 37 i Göteborg!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt Section -->
+    <section id="kontakt" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Kontakt & Öppettider</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>📍 Adress</h3>
+                    <p>Transportgatan 37<br>422 46 Hisings Backa<br>Göteborg</p>
+                    
+                    <h3>📞 Telefon</h3>
+                    <p><a href="tel:0735136002">073-513 60 02</a></p>
+                    
+                    <h3>📧 E-post</h3>
+                    <p><a href="mailto:kontakt@mandi.nu">kontakt@mandi.nu</a></p>
+                    
+                    <h3>🏢 Företagsinformation</h3>
+                    <p>Myside Göteborg AB<br>Org.nr: 559131-3159<br>Ägare: Walid Hamed</p>
+                    
+                    <h3>🗺️ Hitta hit</h3>
+                    <div class="map-buttons">
+                        <a href="https://www.google.com/maps/place/Transportgatan+37,+422+46+Hisings+Backa/@57.7420043,11.9186446,17z/data=!3m1!4b1!4m6!3m5!1s0x464ff2d4c8e8c8c7:0x123456789abcdef0!8m2!3d57.7420043!4d11.9212195!16s%2Fg%2F11c5k9z8y8" target="_blank" class="map-link">
+                            Öppna i Google Maps
+                        </a>
+                        <a href="https://maps.apple.com/?q=Transportgatan+37,+422+46+Hisings+Backa,+Sweden" target="_blank" class="map-link">
+                            Öppna i Apple Maps
+                        </a>
+                    </div>
+                </div>
+                <div class="opening-hours">
+                    <h3>🕒 Öppettider</h3>
+                    <div class="hours">
+                        <div class="hour-row">
+                            <span>Måndag–Fredag:</span>
+                            <span>11:00–22:00</span>
+                        </div>
+                        <div class="hour-row">
+                            <span>Lördag–Söndag:</span>
+                            <span>12:00–22:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Interactive Map -->
+            <div class="map-container">
+                <h3 class="map-title">🗺️ Hitta oss här</h3>
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2130.8234567890123!2d11.9186446!3d57.7420043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x464ff2d4c8e8c8c7%3A0x123456789abcdef0!2sTransportgatan%2037%2C%20422%2046%20Hisings%20Backa!5e0!3m2!1ssv!2sse!4v1234567890123!5m2!1ssv!2sse"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Bäckebol Pizzeria - Transportgatan 37, Hisings Backa">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bäckebol Pizzeria. Alla rättigheter förbehållna.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

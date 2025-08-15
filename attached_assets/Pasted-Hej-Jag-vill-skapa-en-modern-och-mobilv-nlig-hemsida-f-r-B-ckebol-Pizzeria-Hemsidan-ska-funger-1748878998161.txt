@@ -1,0 +1,142 @@
+Hej! Jag vill skapa en modern och mobilvänlig hemsida för Bäckebol Pizzeria.
+
+📱 Hemsidan ska fungera både på dator och mobil. Den ska ha en stilren och enkel design som passar en pizzeria – gärna med färger som rött, vitt och svart eller ett rustikt pizzatema.
+
+Sidan ska innehålla:
+
+En toppmeny med: Hem, Meny, Om oss, Kontakt
+
+En “Visa mer”-funktion på varje maträtt: alltså man ser bara namnet och priset först, och när man trycker på “Visa mer” visas innehållet (beskrivningen).
+
+Produkter ska visas som kort eller rutor i en grid-layout.
+
+Menyn ska vara sorterad efter kategori: pizzor först, sen andra rätter.
+
+📋 Här är hela menyn med priser och innehåll:
+
+🍕 Pizzor
+
+Margherita – från 88 kr – Tomatsås, ost
+
+Fungi – från 95 kr – Tomatsås, ost, champinjoner
+
+Vesuvio – från 95 kr – Tomatsås, ost, skinka
+
+Hawaii – från 98 kr – Tomatsås, ost, skinka, ananas
+
+Capricciosa – från 98 kr – Tomatsås, ost, skinka, champinjoner
+
+Vegetale – från 98 kr – Tomatsås, ost, champinjoner, lök, tomat, paprika, oliver
+
+Falafelpizza – från 98 kr – Tomatsås, ost, falafel, gurka, tomat, isbergssallad, lök, feferoni, valfri sås
+
+🍗 Varmrätter / Grillrätter
+
+Mandi Halv Kyckling – 168 kr – Halv kyckling med ris och tomatsås
+
+Mandi Lammhals – 178 kr – Lammhals med ris och tomatsås
+
+Mandi Lammlägg – 198 kr – Lammlägg med ris och tomatsås
+
+Mansaf Lamm – 178 kr – Lammkött med yoghurtsås och ris
+
+Chicken Crispy – från 98 kr – Kyckling med pommes och aioli
+
+Fish & Chips – 138 kr – Panerad fisk med pommes
+
+👨‍👩‍👧‍👦 Familjekombos
+
+Familjekombo Kyckling – 980 kr
+
+Familjekombo Lamm – 1020 kr
+
+Blandad Familjekombo – 1020 kr
+
+🥙 Rullar
+
+Stor Falafelrulle – 118 kr
+
+Stor Kycklingrulle – 128 kr
+
+Stor Kebabrulle – 128 kr
+
+🥗 Sallader
+
+Kebabsallad – 128 kr
+
+Kycklingsallad – 128 kr
+
+Falafelsallad – 118 kr
+
+Grekisk sallad – 128 kr
+
+Tonfisksallad – 128 kr
+
+Räksallad – 138 kr
+
+🥫 Såser
+
+Kebabsås stark – 10 kr
+
+Kebabsås mild – 10 kr
+
+Vitlökssås – 10 kr
+
+Currysås – 10 kr
+
+🍟 Tillbehör
+
+Pommes Frites – från 40 kr
+
+Hummus – 60 kr
+
+Baba Ghanouch – 60 kr
+
+Orientalisk sallad – från 45 kr
+
+🥤 Drycker 33 cl – 20 kr
+
+Coca-Cola Original
+
+Coca-Cola Zero
+
+Fanta Orange
+
+Sprite
+
+Cola
+
+Cola Light
+
+Ramlösa
+
+Ramlösa Citrus
+
+Ayran
+
+🥤 Drycker 1,5 L – 43 kr
+
+Coca-Cola Original
+
+Coca-Cola Zero
+
+Fanta Orange
+
+Sprite
+
+📍 Kontaktinformation:
+
+Adress: Transportgatan 37, 422 46 Göteborg
+
+Telefonnummer: 031-57 50 00
+
+Öppettider:
+
+Måndag–Fredag: 11:00–22:00
+
+Lördag–Söndag: 12:00–22:00
+
+📌 Gör gärna layouten med flexbox eller grid så det ser modernt ut.
+📌 Gör knappen “Visa mer” funktionell med JavaScript eller liknande.
+
+Tack! Jag vill kunna redigera rätter och priser i framtiden så koden ska vara lätt att uppdatera.

@@ -1,0 +1,359 @@
+Original Pizzor 
+foodora.se
+
+Margerita
+
+Ingredienser: Tomatsås, ost.
+
+Pris: från 88 kr.
+
+(Pizzasallad ingår.)
+
+Fungi
+
+Ingredienser: Tomatsås, ost, champinjoner.
+
+Pris: från 95 kr.
+
+(Pizzasallad ingår.)
+
+Vesuvio
+
+Ingredienser: Tomatsås, ost, skinka.
+
+Pris: från 95 kr.
+
+(Pizzasallad ingår.)
+
+Hawaii
+
+Ingredienser: Tomatsås, ost, skinka, ananas.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Capricciosa
+
+Ingredienser: Tomatsås, ost, skinka, champinjoner.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Fyra Ostar
+
+Ingredienser: Tomatsås, pizzaost, gorgonzola, mozzarella, vittost.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Al Tono
+
+Ingredienser: Tomatsås, ost, tonfisk, valfri sås.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Salami
+
+Ingredienser: Tomatsås, ost, salami, feferoni.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Rimini
+
+Ingredienser: Tomatsås, ost, skinka, krabbfiske.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Venezia
+
+Ingredienser: Tomatsås, ost, skinka, tonfisk.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Marinara
+
+Ingredienser: Tomatsås, ost, räkor, musslor.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Quattro Stagioni
+
+Ingredienser: Tomatsås, ost, skinka, champinjoner, räkor, oliver, kronärtskocka.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Vege Pizzor 
+foodora.se
+
+Vegetale
+
+Ingredienser: Tomatsås, ost, champinjoner, lök, färsk tomat, paprika, oliver.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Falafel Pizza
+
+Ingredienser: Tomatsås, ost, falafel, gurka, tomat, isbergssallad, lök, feferoni, valfri sås.
+
+Pris: från 98 kr.
+
+(Pizzasallad ingår.)
+
+Falafel Pizza Special
+
+Ingredienser: Tomatsås, ost, falafel, oliver, lök, färska tomater, vit ost.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Fontana
+
+Ingredienser: Tomatsås, ost, champinjoner, färsk tomat, färsk vitlök, oliver, vit ost, ruccola.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Italiano
+
+Ingredienser: Tomatsås, mozzarella, pesto, ruccola.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Kebab Pizzor 
+foodora.se
+
+Kebabpizza
+
+Ingredienser: Tomatsås, ost, kebabkött (nöt), champinjoner, lök, feferoni, valfri sås.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Kebabpizza Special
+
+Ingredienser: Kebabkött, färska grönsaker, peperoni, valfri sås.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Rhodos Kebab Pizza
+
+Ingredienser: Tomatsås, ost, kebabkött, vit ost, isbergssallad, gurka, tomat, oliver, lök, feferoni, valfri sås.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Vikingbåt (halv inbakad)
+
+Ingredienser: Tomatsås, ost, kebabkött (nöt), skinka, champinjoner, feferoni, valfri sås.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Chips Kebab Pizza
+
+Ingredienser: Tomatsås, ost, kebabkött, pommes frites, peperoni, valfri sås.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Kyckling Pizzor 
+foodora.se
+
+Kycklingpizza
+
+Ingredienser: Grillad kyckling, peperoni, valfri sås.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Kyckling Special
+
+Ingredienser: Tomatsås, ost, kycklingkebabkött, champinjoner, gurka, tomat, isbergssallad, lök, feferoni, valfri sås.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Indiana
+
+Ingredienser: Kycklingfilé, banan, ananas, jordnötter, curry.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Chips Kyckling Pizza
+
+Ingredienser: Tomatsås, ost, kycklingkebabkött, pommes frites, peperoni, valfri sås.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+CrysPy Pizza (halv inbakad)
+
+Ingredienser: Tomatsås, ost, cryspy kycklingfilé, saltgurka, vitlökssås.
+
+Pris: från 138 kr.
+
+(Pizzasallad ingår.)
+
+Nötfärs Pizzor 
+foodora.se
+
+Bolognaise
+
+Ingredienser: Tomatsås, ost, nötköttfärs, svartpeppar.
+
+Pris: från 108 kr.
+
+(Pizzasallad ingår.)
+
+Mexicana
+
+Ingredienser: Tomatsås, ost, köttfärs, lök, färsk vitlök, jalapeño.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Stupida
+
+Ingredienser: Tomatsås, köttfärs, salami, lök, färsk vitlök.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Milano
+
+Ingredienser: Tomatsås, ost, köttfärs, lök, bacon.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Inbakad Pizzor 
+foodora.se
+
+Calzone
+
+Ingredienser: Tomatsås, ost, skinka.
+
+Pris: från 118 kr.
+
+(Pizzasallad ingår.)
+
+Ciao Ciao
+
+Ingredienser: Tomatsås, ost, oxfilé, lök, vitlök, champinjoner, bearnaisesås.
+
+Pris: från 138 kr.
+
+(Pizzasallad ingår.)
+
+Mamma Mia
+
+Ingredienser: Räkor, skinka, färsk vitlök.
+
+Pris: från 136 kr.
+
+(Pizzasallad ingår.)
+
+Oxfilé Pizzor 
+foodora.se
+
+Huset
+
+Ingredienser: Tomatsås, ost, oxfilé, nötköttfärs, champinjoner, bearnaisesås.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Acapulco
+
+Ingredienser: Tomatsås, ost, oxfilé, champinjoner, lök, färsk vitlök, jalapeño, färska tomater.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Gorgonzola
+
+Ingredienser: Tomatsås, ost, oxfilé, gorgonzola, champinjoner, lök.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Reale
+
+Ingredienser: Tomatsås, ost, oxfilé, ägg, bearnaisesås.
+
+Pris: från 128 kr.
+
+(Pizzasallad ingår.)
+
+Huset Special
+
+Ingredienser: Tomatsås, ost, oxfilé, skinka, champinjoner, ägg, bearnaisesås.
+
+Pris: från 148 kr.
+
+(Pizzasallad ingår.)
+
+Africana
+
+Ingredienser: Tomatsås, ost, oxfilé, banan, ananas, jordnötter, curry.
+
+Pris: från 148 kr.
+
+(Pizzasallad ingår.)
+
+Italia
+
+Ingredienser: Tomatsås, ost, skinka, lök, bacon, oxfilé.
+
+Pris: från 138 kr.
+
+(Pizzasallad ingår.)
+
+Havet Pizzor 
+foodora.se
+
+Frutti di Mare
+
+Ingredienser: Tomatsås, ost, tonfisk, räkor, musslor, krabbfiske.
+
+Pris: från 138 kr.
+
+(Pizzasallad ingår.)
